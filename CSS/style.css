@@ -1,0 +1,658 @@
+* {
+  box-sizing: border-box;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: "Changa One", sans-serif;
+}
+
+li {
+  font-family: "Changa One", sans-serif;
+}
+
+/* Navbar */
+
+.bg-black {
+  --bs-bg-opacity: 1;
+  background-color: transparent !important
+}
+
+
+.navbar-brand {
+  color: #ffc800;
+  font-family: "Montserrat", sans-serif;
+}
+
+.navbar-nav .nav-link {
+  color: #ffc800;
+}
+
+.nav-link {
+  color: #ffc800 !important;
+  margin-left: 15px;
+  border: 2px solid transparent;
+  border-radius: 25px;
+  transition: 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #ffc800 !important;
+  border-color: #ffc800 !important;
+}
+
+
+.navbar-brand:hover {
+  color: rgb(255, 255, 255);
+  text-decoration-line: underline;
+}
+
+.nav-link:hover {
+  text-decoration-line: underline;
+}
+
+i {
+  color: white;
+}
+
+.navbar {
+  background-color: transparent;
+  transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+.navbar .navbar-brand,
+.navbar .nav-link,
+.navbar .navbar-toggler {
+  color: rgb(255, 255, 255);
+  font-size: 20px;
+}
+
+.navbar.scrolled {
+  background-color: #585858 !important;
+  box-shadow: 0 2px 10px rgba(49, 44, 44, 0.212);
+}
+
+.navbar.scrolled .navbar-brand,
+.navbar.scrolled .nav-link,
+.navbar.scrolled .navbar-toggler,
+.navbar.scrolled .h1 {
+  color: #ffc800 !important;
+}
+
+
+.navbar-collapse.show,
+.navbar-collapse.collapsing {
+  background-color: #ffc800 !important;
+}
+
+.navbar-collapse.show .nav-link,
+.navbar-collapse.collapsing .nav-link {
+  color: white !important;
+}
+
+
+/* //////////////////////////////////////////////// */
+
+
+/*  Section home */
+
+html,
+body {
+  overflow-x: hidden;
+}
+
+header {
+  background-image: linear-gradient(#626d2a82, #33390f69, #00000086), url(../imgs/photo_2025-12-28_21-32-33.png);
+  background-size: cover;
+  object-fit: fill;
+}
+
+@media (max-width: 768px) {
+  header {
+    background-position: top center;
+    min-height: 100svh;
+  }
+}
+
+header h1 {
+  font-family: "Changa One", sans-serif;
+
+  color: #ffc800;
+  font-size: 90px;
+}
+
+header h2 {
+  font-family: "Changa One", sans-serif;
+
+  color: #ffc800;
+  font-size: 35px;
+}
+
+header p {
+  text-align: justify;
+  width: 50%;
+}
+
+/* From Uiverse.io by wilsondesouza */ 
+ul {
+  list-style: none;
+}
+
+.example-2 {
+  display: flex;
+  align-items: center;
+ 
+}
+.example-2 .icon-content {
+  margin: 0 10px;
+  position: relative;
+}
+.example-2 .icon-content .tooltip {
+  position: absolute;
+  top: -30px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 5px;
+  opacity: 0;
+  visibility: hidden;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+.example-2 .icon-content:hover .tooltip {
+  opacity: 1;
+  visibility: visible;
+  top: -50px;
+}
+.example-2 .icon-content a {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  color: #4d4d4d;
+  background-color: #fff;
+  transition: all 0.3s ease-in-out;
+}
+.example-2 .icon-content a:hover {
+  box-shadow: 3px 2px 45px 0px rgb(0 0 0 / 12%);
+}
+.example-2 .icon-content a svg {
+  position: relative;
+  z-index: 1;
+  width: 30px;
+  height: 30px;
+}
+.example-2 .icon-content a:hover {
+  color: white;
+}
+.example-2 .icon-content a .filled {
+  position: absolute;
+  top: auto;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 0;
+  background-color: #000;
+  transition: all 0.3s ease-in-out;
+}
+.example-2 .icon-content a:hover .filled {
+  height: 100%;
+}
+
+.example-2 .icon-content a[data-social="whatsapp"] .filled,
+.example-2 .icon-content a[data-social="whatsapp"] ~ .tooltip {
+  background-color: #128c7e;
+}
+
+.example-2 .icon-content a[data-social="facebook"] .filled,
+.example-2 .icon-content a[data-social="facebook"] ~ .tooltip {
+  background-color: #3b5998;
+}
+.example-2 .icon-content a[data-social="instagram"] .filled,
+.example-2 .icon-content a[data-social="instagram"] ~ .tooltip {
+  background: linear-gradient(
+    45deg,
+    #405de6,
+    #5b51db,
+    #b33ab4,
+    #c135b4,
+    #e1306c,
+    #fd1f1f
+  );
+}
+.example-2 .icon-content a[data-social="youtube"] .filled,
+.example-2 .icon-content a[data-social="youtube"] ~ .tooltip {
+  background-color: #ff0000;
+}
+
+
+/* From Uiverse.io by gustavofusco */
+.pencil {
+  display: block;
+  width: 10em;
+  height: 10em;
+}
+
+.pencil__body1,
+.pencil__body2,
+.pencil__body3,
+.pencil__eraser,
+.pencil__eraser-skew,
+.pencil__point,
+.pencil__rotate,
+.pencil__stroke {
+  animation-duration: 3s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+.pencil__body1,
+.pencil__body2,
+.pencil__body3 {
+  transform: rotate(-90deg);
+}
+
+.pencil__body1 {
+  animation-name: pencilBody1;
+}
+
+.pencil__body2 {
+  animation-name: pencilBody2;
+}
+
+.pencil__body3 {
+  animation-name: pencilBody3;
+}
+
+.pencil__eraser {
+  animation-name: pencilEraser;
+  transform: rotate(-90deg) translate(49px, 0);
+}
+
+.pencil__eraser-skew {
+  animation-name: pencilEraserSkew;
+  animation-timing-function: ease-in-out;
+}
+
+.pencil__point {
+  animation-name: pencilPoint;
+  transform: rotate(-90deg) translate(49px, -30px);
+}
+
+.pencil__rotate {
+  animation-name: pencilRotate;
+}
+
+.pencil__stroke {
+  animation-name: pencilStroke;
+  transform: translate(100px, 100px) rotate(-113deg);
+}
+
+/* Animations */
+@keyframes pencilBody1 {
+
+  from,
+  to {
+    stroke-dashoffset: 351.86;
+    transform: rotate(-90deg);
+  }
+
+  50% {
+    stroke-dashoffset: 150.8;
+    /* 3/8 of diameter */
+    transform: rotate(-225deg);
+  }
+}
+
+@keyframes pencilBody2 {
+
+  from,
+  to {
+    stroke-dashoffset: 406.84;
+    transform: rotate(-90deg);
+  }
+
+  50% {
+    stroke-dashoffset: 174.36;
+    transform: rotate(-225deg);
+  }
+}
+
+@keyframes pencilBody3 {
+
+  from,
+  to {
+    stroke-dashoffset: 296.88;
+    transform: rotate(-90deg);
+  }
+
+  50% {
+    stroke-dashoffset: 127.23;
+    transform: rotate(-225deg);
+  }
+}
+
+@keyframes pencilEraser {
+
+  from,
+  to {
+    transform: rotate(-45deg) translate(49px, 0);
+  }
+
+  50% {
+    transform: rotate(0deg) translate(49px, 0);
+  }
+}
+
+@keyframes pencilEraserSkew {
+
+  from,
+  32.5%,
+  67.5%,
+  to {
+    transform: skewX(0);
+  }
+
+  35%,
+  65% {
+    transform: skewX(-4deg);
+  }
+
+  37.5%,
+  62.5% {
+    transform: skewX(8deg);
+  }
+
+  40%,
+  45%,
+  50%,
+  55%,
+  60% {
+    transform: skewX(-15deg);
+  }
+
+  42.5%,
+  47.5%,
+  52.5%,
+  57.5% {
+    transform: skewX(15deg);
+  }
+}
+
+@keyframes pencilPoint {
+
+  from,
+  to {
+    transform: rotate(-90deg) translate(49px, -30px);
+  }
+
+  50% {
+    transform: rotate(-225deg) translate(49px, -30px);
+  }
+}
+
+@keyframes pencilRotate {
+  from {
+    transform: translate(100px, 100px) rotate(0);
+  }
+
+  to {
+    transform: translate(100px, 100px) rotate(720deg);
+  }
+}
+
+@keyframes pencilStroke {
+  from {
+    stroke-dashoffset: 439.82;
+    transform: translate(100px, 100px) rotate(-113deg);
+  }
+
+  50% {
+    stroke-dashoffset: 164.93;
+    transform: translate(100px, 100px) rotate(-113deg);
+  }
+
+  75%,
+  to {
+    stroke-dashoffset: 439.82;
+    transform: translate(100px, 100px) rotate(112deg);
+  }
+}
+
+/* Typing inmation */
+.typing {
+  font-size: 40px;
+  white-space: nowrap;
+  overflow: hidden;
+  border-right: 3px solid #fff;
+  /* مؤشر الكتابة */
+  width: 0;
+  animation:
+    typing 3s steps(15) infinite,
+    blink .7s infinite;
+}
+
+/* عدد الحروف = 15 */
+@keyframes typing {
+  0% {
+    width: 0;
+  }
+
+  50% {
+    width: 15ch;
+  }
+
+  100% {
+    width: 0;
+  }
+}
+
+@keyframes blink {
+
+  0%,
+  50%,
+  100% {
+    border-color: transparent;
+  }
+
+  25%,
+  75% {
+    border-color: white;
+  }
+}
+
+/* /////////////////////////////////////////////// */
+
+/* section About */
+
+#About {
+  /* background-color: #323813b2; */
+  background-image: linear-gradient(#626d2a82, #33390f69, #00000086);
+
+}
+
+#About h2 {
+  font-size: 50px;
+  color: #ffc800;
+}
+
+#About p {
+  text-align: justify;
+  line-height: 2;
+}
+
+/* /////////////////////////////////////////////////// */
+
+#Gallery {
+  /* background-color: #323813b2; */
+  background-image: linear-gradient(#00000086, #33390f69, #626d2a82);
+
+}
+
+#Gallery h2 {
+  font-size: 50px;
+  color: #ffc800;
+}
+
+.card-img-top {
+  width: 100%;
+  height: 250px;
+  /* الطول اللي يعجبك */
+  object-fit: cover;
+  /* يقص الصورة ويحافظ على الشكل */
+}
+
+.card {
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  /* الكارت يطفو */
+  box-shadow: 0 15px 30px rgba(255, 215, 0, 0.6);
+  /* الضوء الذهبي */
+}
+
+/* لو عايز تأثير ضوء أكبر */
+.card::after {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(255, 215, 0, 0.4) 0%, transparent 70%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+
+.card:hover::after {
+  opacity: 1;
+}
+
+/* //////////////////////////////////////////////////// */
+
+
+#Digital {
+  background-image: linear-gradient(#626d2a82, #33390f69, #00000086);
+
+}
+
+#Digital h2 {
+  font-size: 50px;
+  color: #ffc800;
+}
+
+
+.digital-masonry {
+  column-count: 4;
+  /* عدد الأعمدة الأساسي */
+  column-gap: 15px;
+  /* المسافة بين الأعمدة */
+  padding: 0 10px;
+}
+
+.digital-masonry .card {
+  display: inline-block;
+  width: 100%;
+  margin-bottom: 15px;
+  /* المسافة بين الصفوف */
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.digital-masonry .card img {
+  width: 100%;
+  height: auto;
+  /* يحافظ على نسبة الصورة */
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.digital-masonry .card img:hover {
+  transform: scale(1.05);
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .digital-masonry {
+    column-count: 3;
+  }
+}
+
+@media (max-width: 768px) {
+  .digital-masonry {
+    column-count: 2;
+  }
+}
+
+@media (max-width: 480px) {
+  .digital-masonry {
+    column-count: 1;
+  }
+}
+
+/* /////////////////////////////////////////////////////////////////// */
+
+#Funky {
+  background-image: linear-gradient(#00000086, #33390f69, #626d2a82);
+
+}
+
+
+#Funky h2 {
+  font-size: 50px;
+  color: #ffc800;
+}
+
+
+/* ///////////////////////////////////////////////////////////// */
+
+#Portrait {
+  background-image: linear-gradient(#626d2a82, #33390f69, #00000086);
+
+}
+
+#Portrait h2 {
+  font-size: 50px;
+  color: #ffc800;
+}
+
+/* ////////////////////////////////////////////////////////////////// */
+
+#Logo {
+  background-image: linear-gradient(#00000086, #33390f69, #626d2a82);
+
+}
+
+#Logo h2 {
+  font-size: 50px;
+  color: #ffc800;
+}
+
+/* ////////////////////////////////////////////////////////////////// */
+
+/* section Footer */
+
+.Footer h4 {
+  background-color: #585858;
+  font-size: 20px;
+  padding: 20px;
+  margin: 0;
+}
+
+span {
+  color: #ffc800;
+}
